@@ -1,0 +1,3 @@
+{"input": "My name is Alice, I am 34 years old. Email: alice@example.com", "expected": {"name": "Alice", "age": 34, "email": "alice@example.com"}}
+{"input": "Contact: Bob Marley. He is forty. bob@music.io", "expected": {"name": "Bob Marley", "age": null, "email": "bob@music.io"}}
+{"input": "Carol, 29. Reach me at carol@test.org", "expected": {"name": "Carol", "age": 29, "email": "carol@test.org"}}
